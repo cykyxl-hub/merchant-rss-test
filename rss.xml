@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Merchant News Test</title>
+    <link>https://example.com</link>
+    <description>Test Feed</description>
+
+    <item>
+      <title>TUI AG schließt mehrere Filialen</title>
+      <link>https://example.com/tui-news</link>
+      <description>TUI AG announced store closures.</description>
+      <guid>test-001</guid>
+      <pubDate>Thu, 09 Jul 2026 10:00:00 GMT</pubDate>
+    </item>
+
+  </channel>
+</rss>
